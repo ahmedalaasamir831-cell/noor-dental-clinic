@@ -21,7 +21,7 @@ Hero with rating and next-available-slot cards · services grid · about the cli
 The page is static, but it needs to be served over HTTP so the self-hosted fonts load (browsers block web fonts on `file://`):
 
 ```bash
-cd noor-dental-landing
+cd noor-dental-clinic
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
