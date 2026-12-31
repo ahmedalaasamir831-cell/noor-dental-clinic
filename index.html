@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة نُور للأسنان | Noor Dental Clinic</title>
+<meta name="description" content="عيادة أسنان متخصصة في الرياض: زراعة، تقويم شفاف، تجميل أسنان، وعلاج جذور — بخطة واضحة قبل العلاج وفريق يشرح كل خطوة.">
+<meta name="theme-color" content="#0F6B5C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="عيادة نُور للأسنان | Noor Dental Clinic">
+<meta property="og:description" content="ابتسامة تثق بها، بلمسة هادئة. زراعة، تقويم شفاف، وتجميل أسنان في الرياض.">
+<meta property="og:image" content="screenshots/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/ibmplexsansarabic-arabic-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibmplexsansarabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M12 3.2c-1.9 0-2.5 1-4 1s-2.4-1-2.9.2C4 6.8 5 9.3 5.6 11.8c.6 2.4.4 6.6 1.8 7.6 1.2.9 2-.7 2.4-2.5.4-1.6.8-2.5 2.2-2.5s1.8.9 2.2 2.5c.4 1.8 1.2 3.4 2.4 2.5 1.4-1 1.2-5.2 1.8-7.6.6-2.5 1.6-5 .5-7.4-.5-1.2-1.4-.2-2.9-.2s-2.1-1-4-1Z"/></symbol>
+  <symbol id="i-braces" viewBox="0 0 24 24"><path d="M3 9.5h18M3 14.5h18"/><rect x="5.5" y="7" width="4" height="5" rx="1"/><rect x="14.5" y="7" width="4" height="5" rx="1"/><rect x="10" y="12" width="4" height="5" rx="1"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3Z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></symbol>
+  <symbol id="i-implant" viewBox="0 0 24 24"><path d="M12 3.5c2 0 3 1 4 1s1.6 0 1.9.9c.5 1.6-.4 3-1 4.2"/><path d="M12 3.5c-2 0-3 1-4 1s-1.6 0-1.9.9c-.5 1.6.4 3 1 4.2"/><path d="M8.1 9.6h7.8"/><path d="M12 9.6V21"/><path d="M10 13h4M10 16.2h4M10.5 19.2h3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.2 3v5.8c0 4.3-3 7.7-7.2 9.2-4.2-1.5-7.2-4.9-7.2-9.2V6L12 3Z"/><path d="M8.8 11.8l2.2 2.2 4.2-4.2"/></symbol>
+  <symbol id="i-child" viewBox="0 0 24 24"><path d="M9 4.5c-1.4 0-1.9.8-3 .8S4.3 4.5 4 5.4c-.8 1.8 0 3.7.4 5.5.5 1.9.3 5 1.4 5.7.9.6 1.5-.6 1.8-2 .3-1.2.6-1.9 1.6-1.9"/><path d="M15 4.5c1.4 0 1.9.8 3 .8s1.7-.8 2 .1c.8 1.8 0 3.7-.4 5.5"/><path d="M12 12.5c1.6-1.7 4.4-1.2 4.4 1 0 1.9-2.6 3.9-4.4 5-1.8-1.1-4.4-3.1-4.4-5 0-2.2 2.8-2.7 4.4-1Z"/></symbol>
+  <symbol id="i-root" viewBox="0 0 24 24"><path d="M12 3.4c-1.7 0-2.2.9-3.6.9s-2.2-.9-2.6.2c-1 2.1-.1 4.3.4 6.4.5 2.2.3 5.9 1.6 6.8 1 .7 1.8-.6 2.1-2.2"/><path d="M12 3.4c1.7 0 2.2.9 3.6.9s2.2-.9 2.6.2c1 2.1.1 4.3-.4 6.4-.5 2.2-.3 5.9-1.6 6.8-1 .7-1.8-.6-2.1-2.2"/><path d="M12 8.5v9.8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.6 3.5H5.4c-1 0-1.8.8-1.7 1.8.4 4.5 2.4 8.5 5.4 11.4 2.9 2.8 6.8 4.6 11 4.9 1 .1 1.8-.7 1.8-1.7v-2.2c0-.8-.5-1.4-1.3-1.6l-2.6-.6c-.7-.2-1.4.1-1.8.7l-.7 1a13.4 13.4 0 0 1-5.3-5.3l1-.7c.6-.4.9-1.1.7-1.8l-.6-2.6c-.2-.8-.8-1.3-1.6-1.3Z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 2.8a9.1 9.1 0 0 0-7.8 13.8L3 21.4l4.9-1.3A9.1 9.1 0 1 0 12 2.8Zm0 1.7a7.4 7.4 0 0 1 3.9 13.7l-.5.3-3 .8.8-2.9-.4-.6A7.4 7.4 0 0 1 12 4.5Zm-2.7 3.3c-.2 0-.5 0-.7.3-.3.3-.8.8-.8 1.8s.7 2 .8 2.2c.2.2 1.4 2.3 3.5 3.1 1.7.7 2.1.6 2.5.5.5 0 1.4-.5 1.6-1.1.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3l-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.4c-.2-.4-.3-.4-.5-.4Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 6l-6 6 6 6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M3.5 12h17"/><path d="M12 3.4c2.4 2.3 3.6 5.3 3.6 8.6s-1.2 6.3-3.6 8.6c-2.4-2.3-3.6-5.3-3.6-8.6S9.6 5.7 12 3.4Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="16.9" cy="7.1" r="1.1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="3"/><path d="M8 3.2v4M16 3.2v4M3.6 10.4h16.8"/></symbol>
+</svg>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">تخطَّ إلى المحتوى</a>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="wrap topbar__inner">
+    <span class="topbar__item"><svg class="ic"><use href="#i-pin"/></svg><span data-i18n="topbar.address">الرياض، حي الياسمين</span></span>
+    <span class="topbar__item"><svg class="ic"><use href="#i-clock"/></svg><span data-i18n="topbar.hours">السبت – الخميس · 10 ص – 10 م</span></span>
+    <a class="topbar__item topbar__phone" href="tel:+966110000000" dir="ltr"><svg class="ic"><use href="#i-phone"/></svg><span>+966 11 000 0000</span></a>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="Noor Dental Clinic">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E9C82"/><stop offset="1" stop-color="#0B4E44"/></linearGradient></defs><rect width="44" height="44" rx="13" fill="url(#bm)"/><path d="M22 11.5c-2.6 0-3.4 1.3-5.4 1.3s-3.2-1.3-3.9.3c-1.4 3 0 6.4.7 9 .8 2.9.5 7.9 2.4 9 1.6 1 2.6-.9 3.1-3.1.5-1.9 1.1-3 3.1-3s2.6 1.1 3.1 3c.5 2.2 1.5 4.1 3.1 3.1 1.9-1.1 1.6-6.1 2.4-9 .7-2.6 2.1-6 .7-9-.7-1.6-1.9-.3-3.9-.3s-2.8-1.3-5.4-1.3Z" fill="#fff" opacity=".95"/><circle cx="33" cy="12" r="2.4" fill="#C79A5B"/></svg>
+      </span>
+      <span class="brand__text">
+        <strong data-i18n="brand.name">نُور</strong>
+        <small data-i18n="brand.tag">عيادة أسنان</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services" data-i18n="nav.services">خدماتنا</a>
+      <a href="#about" data-i18n="nav.about">عن العيادة</a>
+      <a href="#doctors" data-i18n="nav.doctors">الأطباء</a>
+      <a href="#reviews" data-i18n="nav.reviews">آراء المرضى</a>
+      <a href="#faq" data-i18n="nav.faq">أسئلة شائعة</a>
+      <a href="#contact" data-i18n="nav.contact">تواصل</a>
+      <a class="nav__cta" href="#contact" data-i18n="cta.book">احجز موعدك</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">
+        <svg class="ic"><use href="#i-globe"/></svg>
+        <span id="langLabel">EN</span>
+      </button>
+      <a class="btn btn--primary btn--sm header__cta" href="#contact" data-i18n="cta.book">احجز موعدك</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <svg class="ic"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow"><span class="dot"></span> عيادة أسنان متخصصة في الرياض</p>
+        <h1 class="hero__title reveal" data-i18n="hero.title">ابتسامة تثق بها<br><span class="hl">بلمسة هادئة</span></h1>
+        <p class="hero__lead reveal" data-i18n="hero.lead">زراعة، تقويم شفاف، وتجميل أسنان، بأجهزة حديثة وفريق يشرح لك كل خطوة قبل ما تبدأ، بدون ضغط وبدون قرارات مستعجلة.</p>
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary" href="#contact"><span data-i18n="cta.bookNow">احجز موعدك الآن</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="https://wa.me/966500000000" target="_blank" rel="noopener"><svg class="ic ic--wa"><use href="#i-whatsapp"/></svg><span data-i18n="cta.whatsapp">تواصل واتساب</span></a>
+        </div>
+        <ul class="trust reveal">
+          <li>
+            <span class="trust__num">4.9</span>
+            <span class="trust__stars" aria-hidden="true"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
+            <span class="trust__lbl" data-i18n="hero.trustRating">تقييم جوجل · 412 مراجعة</span>
+          </li>
+          <li><span class="trust__num">+2,400</span><span class="trust__lbl" data-i18n="hero.trustPatients">مريض منذ 2013</span></li>
+          <li><span class="trust__num">12</span><span class="trust__lbl" data-i18n="hero.trustYears">سنة خبرة</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual reveal" aria-hidden="true">
+        <div class="arch">
+          <div class="arch__grain"></div>
+          <svg class="arch__art" viewBox="0 0 320 420" fill="none">
+            <circle cx="160" cy="150" r="104" stroke="#fff" stroke-opacity=".14" stroke-width="1.2"/>
+            <circle cx="160" cy="150" r="72" stroke="#fff" stroke-opacity=".10" stroke-width="1.2"/>
+            <path d="M160 84c-19 0-25 9-40 9s-24-9-29 2c-10 22 0 47 5 66 6 21 4 58 18 66 12 7 19-7 23-23 4-14 8-22 23-22s19 8 23 22c4 16 11 30 23 23 14-8 12-45 18-66 5-19 15-44 5-66-5-11-14-2-29-2s-21-9-40-9Z" stroke="#fff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M228 74l7 18 18 7-18 7-7 18-7-18-18-7 18-7 7-18Z" fill="#C79A5B" fill-opacity=".9"/>
+          </svg>
+          <div class="arch__badge">
+            <span class="arch__badge-dot"></span>
+            <span data-i18n="hero.badge">مرخّصة من وزارة الصحة</span>
+          </div>
+        </div>
+
+        <div class="float float--rating">
+          <div class="float__row">
+            <span class="float__score">4.9</span>
+            <span class="float__stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
+          </div>
+          <p class="float__muted" data-i18n="hero.card1">412 مراجعة على جوجل</p>
+        </div>
+
+        <div class="float float--slot">
+          <span class="float__icon"><svg class="ic"><use href="#i-calendar"/></svg></span>
+          <div>
+            <p class="float__label" data-i18n="hero.card2label">أقرب موعد متاح</p>
+            <p class="float__value" data-i18n="hero.card2value">اليوم · 6:30 م</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div class="wrap strip__inner">
+        <span><svg class="ic"><use href="#i-shield"/></svg><span data-i18n="strip.1">تعقيم بمعايير عالمية</span></span>
+        <span><svg class="ic"><use href="#i-sparkle"/></svg><span data-i18n="strip.2">تصوير ثلاثي الأبعاد</span></span>
+        <span><svg class="ic"><use href="#i-check"/></svg><span data-i18n="strip.3">تأمين طبي معتمد</span></span>
+        <span><svg class="ic"><use href="#i-clock"/></svg><span data-i18n="strip.4">مواعيد مسائية بدون انتظار</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow reveal" data-i18n="services.eyebrow"><span class="dot"></span> خدماتنا</p>
+        <h2 class="section__title reveal" data-i18n="services.title">كل ما تحتاجه أسنانك في مكان واحد</h2>
+        <p class="section__lead reveal" data-i18n="services.lead">نبدأ دائمًا بالتشخيص والشرح، ونعرض عليك الخيارات وأسعارها قبل أي إجراء.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__icon"><svg class="ic"><use href="#i-implant"/></svg></span>
+          <h3 data-i18n="svc.1.t">زراعة الأسنان</h3>
+          <p data-i18n="svc.1.d">زراعة فورية بتقنية ثلاثية الأبعاد مع تخطيط مسبق للفك.</p>
+          <span class="chip" data-i18n="svc.1.c">جلسة 60 دقيقة</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon"><svg class="ic"><use href="#i-braces"/></svg></span>
+          <h3 data-i18n="svc.2.t">تقويم شفاف</h3>
+          <p data-i18n="svc.2.d">تقويم غير مرئي بخطة رقمية ترى نتيجتها قبل البدء.</p>
+          <span class="chip" data-i18n="svc.2.c">متابعة كل 6 أسابيع</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon"><svg class="ic"><use href="#i-sparkle"/></svg></span>
+          <h3 data-i18n="svc.3.t">تبييض بالليزر</h3>
+          <p data-i18n="svc.3.d">تبييض آمن لدرجات واضحة في جلسة واحدة بدون حساسية.</p>
+          <span class="chip" data-i18n="svc.3.c">جلسة 45 دقيقة</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon"><svg class="ic"><use href="#i-tooth"/></svg></span>
+          <h3 data-i18n="svc.4.t">حشوات تجميلية</h3>
+          <p data-i18n="svc.4.d">حشوات بلون السن تحافظ على شكل الضرس ووظيفته.</p>
+          <span class="chip" data-i18n="svc.4.c">جلسة 30–45 دقيقة</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon"><svg class="ic"><use href="#i-root"/></svg></span>
+          <h3 data-i18n="svc.5.t">علاج جذور</h3>
+          <p data-i18n="svc.5.d">علاج عصب بدون ألم باستخدام مجهر ومواد حديثة.</p>
+          <span class="chip" data-i18n="svc.5.c">جلسة إلى جلستين</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon"><svg class="ic"><use href="#i-child"/></svg></span>
+          <h3 data-i18n="svc.6.t">أسنان الأطفال</h3>
+          <p data-i18n="svc.6.d">زيارة مريحة للصغار بشرح مبسّط وجلسة تعرّف قبل العلاج.</p>
+          <span class="chip" data-i18n="svc.6.c">جلسة 30 دقيقة</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / why us -->
+  <section class="section section--alt" id="about">
+    <div class="wrap about">
+      <div class="about__copy">
+        <p class="eyebrow reveal" data-i18n="about.eyebrow"><span class="dot"></span> عن العيادة</p>
+        <h2 class="section__title reveal" data-i18n="about.title">قرار العلاج يبدأ من فهمك له</h2>
+        <p class="section__lead reveal" data-i18n="about.lead">في نُور نشرح التشخيص بلغة واضحة، ونعرض الخيارات والخطة الزمنية والتكلفة قبل البدء. تخرج من الاستشارة وأنت تعرف بالضبط ما الذي يحدث ولماذا.</p>
+        <ul class="checklist">
+          <li class="reveal"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="about.b1">خطة علاج مكتوبة قبل أي إجراء</span></li>
+          <li class="reveal"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="about.b2">تعقيم على مستوى المستشفيات لكل أداة</span></li>
+          <li class="reveal"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="about.b3">تذكير بالمواعيد عبر واتساب</span></li>
+          <li class="reveal"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="about.b4">تقسيط على 3 و6 أشهر بدون فوائد</span></li>
+        </ul>
+        <a class="link-arrow reveal" href="#contact"><span data-i18n="about.cta">احجز استشارتك الأولى</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="about__panel reveal">
+        <div class="stat"><span class="stat__num">98%</span><p data-i18n="about.s1">نسبة رضا المرضى بعد العلاج</p></div>
+        <div class="stat"><span class="stat__num">24h</span><p data-i18n="about.s2">متوسط وقت الرد على طلبات المواعيد</p></div>
+        <div class="stat"><span class="stat__num">6</span><p data-i18n="about.s3">تخصصات تحت سقف واحد</p></div>
+        <div class="stat"><span class="stat__num">0</span><p data-i18n="about.s4">انتظار بدون إشعار مسبق</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section class="section" id="doctors">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow reveal" data-i18n="docs.eyebrow"><span class="dot"></span> فريقنا</p>
+        <h2 class="section__title reveal" data-i18n="docs.title">أطباء تعرف اسمهم قبل ما تدخل</h2>
+        <p class="section__lead reveal" data-i18n="docs.lead">كل حالة يتابعها طبيب واحد من أول استشارة حتى آخر متابعة.</p>
+      </header>
+
+      <div class="docs">
+        <article class="doc reveal">
+          <div class="doc__avatar" aria-hidden="true"><span>س</span></div>
+          <h3 data-i18n="doc.1.n">د. سارة العتيبي</h3>
+          <p class="doc__role" data-i18n="doc.1.r">أخصائية تقويم الأسنان</p>
+          <p class="doc__meta" data-i18n="doc.1.m">14 سنة خبرة · زمالة التقويم الشفاف</p>
+        </article>
+        <article class="doc reveal">
+          <div class="doc__avatar doc__avatar--b" aria-hidden="true"><span>خ</span></div>
+          <h3 data-i18n="doc.2.n">د. خالد الحربي</h3>
+          <p class="doc__role" data-i18n="doc.2.r">استشاري زراعة الأسنان</p>
+          <p class="doc__meta" data-i18n="doc.2.m">11 سنة خبرة · زراعة فورية</p>
+        </article>
+        <article class="doc reveal">
+          <div class="doc__avatar doc__avatar--c" aria-hidden="true"><span>ن</span></div>
+          <h3 data-i18n="doc.3.n">د. نورة القحطاني</h3>
+          <p class="doc__role" data-i18n="doc.3.r">أخصائية تجميل الأسنان</p>
+          <p class="doc__meta" data-i18n="doc.3.m">9 سنوات خبرة · تبييض وحشوات تجميلية</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section section--alt" id="reviews">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow reveal" data-i18n="rev.eyebrow"><span class="dot"></span> آراء المرضى</p>
+        <h2 class="section__title reveal" data-i18n="rev.title">تجارب حقيقية، بكلماتهم</h2>
+      </header>
+
+      <div class="quotes">
+        <figure class="quote reveal">
+          <div class="quote__stars" aria-hidden="true"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+          <blockquote data-i18n="rev.1.q">أول مرة أطلع من عيادة أسنان وأنا فاهمة كل خطوة. شرحوا لي الخطة والتكلفة قبل ما نبدأ، وما حسّيت بأي ألم.</blockquote>
+          <figcaption><span class="quote__avatar" data-i18n="rev.1.i">س</span><span class="quote__who"><span data-i18n="rev.1.n">سارة م.</span><small data-i18n="rev.1.r">تقويم شفاف</small></span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="quote__stars" aria-hidden="true"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+          <blockquote data-i18n="rev.2.q">المواعيد دقيقة، والانتظار ما تعدّى خمس دقايق. سويت زراعة ضرسين والمتابعة كانت مرتبة كل أسبوع.</blockquote>
+          <figcaption><span class="quote__avatar" data-i18n="rev.2.i">ع</span><span class="quote__who"><span data-i18n="rev.2.n">عبدالله ع.</span><small data-i18n="rev.2.r">زراعة أسنان</small></span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="quote__stars" aria-hidden="true"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+          <blockquote data-i18n="rev.3.q">جيت مع بنتي خايفة من دكتور الأسنان، وخلّوها تتعرف على العيادة أول مرة بدون أي علاج. طلعت وهي تضحك.</blockquote>
+          <figcaption><span class="quote__avatar" data-i18n="rev.3.i">ن</span><span class="quote__who"><span data-i18n="rev.3.n">نورة ف.</span><small data-i18n="rev.3.r">أسنان الأطفال</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking + contact -->
+  <section class="section" id="contact">
+    <div class="wrap contact">
+      <div class="contact__side">
+        <p class="eyebrow reveal" data-i18n="contact.eyebrow"><span class="dot"></span> احجز موعدك</p>
+        <h2 class="section__title reveal" data-i18n="contact.title">اختار الوقت اللي يناسبك، وإحنا نتأكد منه</h2>
+        <p class="section__lead reveal" data-i18n="contact.lead">أرسل الطلب ونتواصل معك خلال ساعات العمل لتثبيت الموعد. ما تحتاج تدفع أي مبلغ قبل الاستشارة.</p>
+
+        <ul class="contact__list">
+          <li class="reveal">
+            <span class="contact__icon"><svg class="ic"><use href="#i-phone"/></svg></span>
+            <div><small data-i18n="contact.phoneL">اتصال</small><a href="tel:+966110000000" dir="ltr">+966 11 000 0000</a></div>
+          </li>
+          <li class="reveal">
+            <span class="contact__icon"><svg class="ic ic--wa"><use href="#i-whatsapp"/></svg></span>
+            <div><small data-i18n="contact.waL">واتساب</small><a href="https://wa.me/966500000000" target="_blank" rel="noopener" dir="ltr">+966 50 000 0000</a></div>
+          </li>
+          <li class="reveal">
+            <span class="contact__icon"><svg class="ic"><use href="#i-pin"/></svg></span>
+            <div><small data-i18n="contact.addrL">العنوان</small><span data-i18n="contact.addr">طريق الأمير محمد بن سلمان، حي الياسمين، الرياض</span></div>
+          </li>
+          <li class="reveal">
+            <span class="contact__icon"><svg class="ic"><use href="#i-clock"/></svg></span>
+            <div><small data-i18n="contact.hoursL">ساعات العمل</small><span class="hrs"><span data-i18n="contact.hours1">السبت – الخميس 10 ص – 10 م</span><span class="hrs__sep">·</span><span data-i18n="contact.hours2">الجمعة 4 م – 10 م</span></span></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="bookingForm" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="form.name">الاسم الكامل</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" data-i18n-ph="form.namePh" placeholder="مثال: نورة العتيبي" required>
+          <p class="err" data-err-for="f-name" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="f-phone" data-i18n="form.phone">رقم الجوال</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="05X XXX XXXX" required>
+          <p class="err" data-err-for="f-phone" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="f-service" data-i18n="form.service">الخدمة المطلوبة</label>
+          <div class="select-wrap">
+            <select id="f-service" name="service" required>
+              <option value="" data-i18n="form.servicePh">اختر الخدمة</option>
+              <option value="implant" data-i18n="svc.1.t">زراعة الأسنان</option>
+              <option value="braces" data-i18n="svc.2.t">تقويم شفاف</option>
+              <option value="whitening" data-i18n="svc.3.t">تبييض بالليزر</option>
+              <option value="filling" data-i18n="svc.4.t">حشوات تجميلية</option>
+              <option value="root" data-i18n="svc.5.t">علاج جذور</option>
+              <option value="kids" data-i18n="svc.6.t">أسنان الأطفال</option>
+              <option value="check" data-i18n="form.serviceOther">استشارة عامة</option>
+            </select>
+            <svg class="ic select-wrap__ic"><use href="#i-chevron"/></svg>
+          </div>
+          <p class="err" data-err-for="f-service" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="f-date" data-i18n="form.date">التاريخ المفضل</label>
+          <input id="f-date" name="date" type="date" required>
+          <p class="err" data-err-for="f-date" hidden></p>
+        </div>
+
+        <div class="field field--full">
+          <label for="f-notes" data-i18n="form.notes">ملاحظات <span class="opt" data-i18n="form.optional">(اختياري)</span></label>
+          <textarea id="f-notes" name="notes" rows="3" data-i18n-ph="form.notesPh" placeholder="اكتب أي شيء يساعدنا نجهّز لك: وقت مفضل، حالة سابقة، أو سؤال."></textarea>
+        </div>
+
+        <label class="consent field--full">
+          <input type="checkbox" id="f-consent" name="consent" checked>
+          <span data-i18n="form.consent">أوافق على التواصل معي عبر واتساب أو الهاتف لتأكيد الموعد.</span>
+        </label>
+
+        <div class="field--full form__foot">
+          <button class="btn btn--primary btn--block" type="submit"><span data-i18n="form.submit">أرسل طلب الموعد</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+          <p class="form__note" data-i18n="form.note">بياناتك تُستخدم لتأكيد الموعد فقط.</p>
+        </div>
+
+        <div class="form__success" id="formSuccess" hidden role="status" aria-live="polite">
+          <span class="form__success-ic"><svg class="ic"><use href="#i-check"/></svg></span>
+          <div>
+            <strong data-i18n="form.successT">وصلنا طلبك</strong>
+            <p data-i18n="form.successD">نتواصل معك خلال ساعات العمل لتثبيت الموعد. تقدر تكلمنا على الرقم أعلاه في أي وقت.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="wrap faq">
+      <header class="section__head section__head--start">
+        <p class="eyebrow reveal" data-i18n="faq.eyebrow"><span class="dot"></span> أسئلة شائعة</p>
+        <h2 class="section__title reveal" data-i18n="faq.title">قبل ما تحجز</h2>
+      </header>
+      <div class="accordion">
+        <details class="acc reveal" open>
+          <summary><span data-i18n="faq.1.q">هل الاستشارة الأولى مدفوعة؟</span><svg class="ic acc__ic"><use href="#i-chevron"/></svg></summary>
+          <p data-i18n="faq.1.a">الاستشارة الأولى والتشخيص مجانية عند حجز أي علاج. تشمل الفحص والتصوير المبدئي وخطة العلاج المكتوبة.</p>
+        </details>
+        <details class="acc reveal">
+          <summary><span data-i18n="faq.2.q">هل تقبلون التأمين الطبي؟</span><svg class="ic acc__ic"><use href="#i-chevron"/></svg></summary>
+          <p data-i18n="faq.2.a">نتعامل مع أكبر شركات التأمين في المملكة. أرسل لنا اسم شركتك عبر واتساب ونتأكد من التغطية قبل الموعد.</p>
+        </details>
+        <details class="acc reveal">
+          <summary><span data-i18n="faq.3.q">كم يستغرق تقويم الأسنان الشفاف؟</span><svg class="ic acc__ic"><use href="#i-chevron"/></svg></summary>
+          <p data-i18n="faq.3.a">غالبًا بين 6 و14 شهرًا حسب الحالة. بعد التصوير الرقمي تشاهد خطة الحركة والنتيجة المتوقعة قبل البدء.</p>
+        </details>
+        <details class="acc reveal">
+          <summary><span data-i18n="faq.4.q">هل يوجد تقسيط؟</span><svg class="ic acc__ic"><use href="#i-chevron"/></svg></summary>
+          <p data-i18n="faq.4.a">نعم، تقسيط على 3 أو 6 أشهر بدون فوائد لخطط العلاج التي تتجاوز 1,500 ريال.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="#top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44"><rect width="44" height="44" rx="13" fill="#fff" fill-opacity=".08"/><path d="M22 11.5c-2.6 0-3.4 1.3-5.4 1.3s-3.2-1.3-3.9.3c-1.4 3 0 6.4.7 9 .8 2.9.5 7.9 2.4 9 1.6 1 2.6-.9 3.1-3.1.5-1.9 1.1-3 3.1-3s2.6 1.1 3.1 3c.5 2.2 1.5 4.1 3.1 3.1 1.9-1.1 1.6-6.1 2.4-9 .7-2.6 2.1-6 .7-9-.7-1.6-1.9-.3-3.9-.3s-2.8-1.3-5.4-1.3Z" fill="#fff" opacity=".92"/><circle cx="33" cy="12" r="2.4" fill="#C79A5B"/></svg>
+        </span>
+        <span class="brand__text"><strong data-i18n="brand.name">نُور</strong><small data-i18n="brand.tag">عيادة أسنان</small></span>
+      </a>
+      <p data-i18n="footer.line">عيادة أسنان متخصصة في الرياض. زراعة، تقويم، وتجميل، بخطة واضحة قبل أي إجراء.</p>
+      <div class="footer__social">
+        <a href="https://wa.me/966500000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-whatsapp"/></svg></a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
+        <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg class="ic"><use href="#i-x"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <h4 data-i18n="footer.navT">روابط سريعة</h4>
+      <a href="#services" data-i18n="nav.services">خدماتنا</a>
+      <a href="#about" data-i18n="nav.about">عن العيادة</a>
+      <a href="#doctors" data-i18n="nav.doctors">الأطباء</a>
+      <a href="#faq" data-i18n="nav.faq">أسئلة شائعة</a>
+    </nav>
+
+    <div class="footer__contact">
+      <h4 data-i18n="footer.contactT">تواصل معنا</h4>
+      <p dir="ltr">+966 11 000 0000</p>
+      <p data-i18n="contact.addr">طريق الأمير محمد بن سلمان، حي الياسمين، الرياض</p>
+      <p class="hrs"><span data-i18n="contact.hours1">السبت – الخميس 10 ص – 10 م</span><span class="hrs__sep">·</span><span data-i18n="contact.hours2">الجمعة 4 م – 10 م</span></p>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2027</span> <span data-i18n="footer.rights">عيادة نُور للأسنان. جميع الحقوق محفوظة.</span></p>
+    <button class="lang lang--footer" id="langToggle2" type="button">
+      <svg class="ic"><use href="#i-globe"/></svg><span id="langLabel2">English</span>
+    </button>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/966500000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg class="ic ic--wa"><use href="#i-whatsapp"/></svg>
+</a>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
